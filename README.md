@@ -1,0 +1,2 @@
+# Crypto-Pulse
+Relatorio preditivo
